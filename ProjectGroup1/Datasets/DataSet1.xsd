@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet1" targetNamespace="http://tempuri.org/DataSet1.xsd" xmlns:mstns="http://tempuri.org/DataSet1.xsd" xmlns="http://tempuri.org/DataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSet1" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Transaction" msprop:Generator_RowClassName="TransactionRow" msprop:Generator_RowEvHandlerName="TransactionRowChangeEventHandler" msprop:Generator_RowDeletedName="TransactionRowDeleted" msprop:Generator_RowDeletingName="TransactionRowDeleting" msprop:Generator_RowEvArgName="TransactionRowChangeEvent" msprop:Generator_TablePropName="Transaction" msprop:Generator_RowChangedName="TransactionRowChanged" msprop:Generator_UserTableName="Transaction" msprop:Generator_RowChangingName="TransactionRowChanging" msprop:Generator_TableClassName="TransactionDataTable" msprop:Generator_TableVarName="tableTransaction">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Transaction_x0020_ID" msprop:Generator_UserColumnName="Transaction ID" msprop:Generator_ColumnPropNameInTable="Transaction_IDColumn" msprop:Generator_ColumnPropNameInRow="Transaction_ID" msprop:Generator_ColumnVarNameInTable="columnTransaction_ID" type="xs:string" minOccurs="0" />
+              <xs:element name="Buyer" msprop:Generator_UserColumnName="Buyer" msprop:Generator_ColumnPropNameInTable="BuyerColumn" msprop:Generator_ColumnPropNameInRow="Buyer" msprop:Generator_ColumnVarNameInTable="columnBuyer" type="xs:string" minOccurs="0" />
+              <xs:element name="Transaction_x0020_Date" msprop:Generator_UserColumnName="Transaction Date" msprop:Generator_ColumnPropNameInTable="Transaction_DateColumn" msprop:Generator_ColumnPropNameInRow="Transaction_Date" msprop:Generator_ColumnVarNameInTable="columnTransaction_Date" type="xs:string" minOccurs="0" />
+              <xs:element name="Payment_x0020_Method" msprop:Generator_UserColumnName="Payment Method" msprop:Generator_ColumnPropNameInTable="Payment_MethodColumn" msprop:Generator_ColumnPropNameInRow="Payment_Method" msprop:Generator_ColumnVarNameInTable="columnPayment_Method" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Transaction_x0020_Detail" msprop:Generator_RowClassName="Transaction_DetailRow" msprop:Generator_RowEvHandlerName="Transaction_DetailRowChangeEventHandler" msprop:Generator_RowDeletedName="Transaction_DetailRowDeleted" msprop:Generator_RowDeletingName="Transaction_DetailRowDeleting" msprop:Generator_RowEvArgName="Transaction_DetailRowChangeEvent" msprop:Generator_TablePropName="Transaction_Detail" msprop:Generator_RowChangedName="Transaction_DetailRowChanged" msprop:Generator_UserTableName="Transaction Detail" msprop:Generator_RowChangingName="Transaction_DetailRowChanging" msprop:Generator_TableClassName="Transaction_DetailDataTable" msprop:Generator_TableVarName="tableTransaction_Detail">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Transaction_x0020_ID" msprop:Generator_UserColumnName="Transaction ID" msprop:Generator_ColumnPropNameInTable="Transaction_IDColumn" msprop:Generator_ColumnPropNameInRow="Transaction_ID" msprop:Generator_ColumnVarNameInTable="columnTransaction_ID" type="xs:string" minOccurs="0" />
+              <xs:element name="Jewel_x0020_Name" msprop:Generator_UserColumnName="Jewel Name" msprop:Generator_ColumnPropNameInTable="Jewel_NameColumn" msprop:Generator_ColumnPropNameInRow="Jewel_Name" msprop:Generator_ColumnVarNameInTable="columnJewel_Name" type="xs:string" minOccurs="0" />
+              <xs:element name="Quantity" msprop:Generator_UserColumnName="Quantity" msprop:Generator_ColumnPropNameInTable="QuantityColumn" msprop:Generator_ColumnPropNameInRow="Quantity" msprop:Generator_ColumnVarNameInTable="columnQuantity" type="xs:string" minOccurs="0" />
+              <xs:element name="Price" msprop:Generator_UserColumnName="Price" msprop:Generator_ColumnPropNameInTable="PriceColumn" msprop:Generator_ColumnPropNameInRow="Price" msprop:Generator_ColumnVarNameInTable="columnPrice" type="xs:string" minOccurs="0" />
+              <xs:element name="Subtotal" msprop:Generator_ColumnPropNameInRow="Subtotal" msprop:Generator_ColumnPropNameInTable="SubtotalColumn" msprop:Generator_ColumnVarNameInTable="columnSubtotal" msprop:Generator_UserColumnName="Subtotal" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+  <xs:annotation>
+    <xs:appinfo>
+      <msdata:Relationship name="Transaction_Transaction_x0020_Detail" msdata:parent="Transaction" msdata:child="Transaction_x0020_Detail" msdata:parentkey="Transaction_x0020_ID" msdata:childkey="Transaction_x0020_ID" msprop:Generator_UserParentTable="Transaction" msprop:Generator_UserChildTable="Transaction Detail" msprop:Generator_RelationVarName="relationTransaction_Transaction_Detail" msprop:Generator_ChildPropName="GetTransaction_DetailRows" msprop:Generator_UserRelationName="Transaction_Transaction Detail" msprop:Generator_ParentPropName="TransactionRow" />
+    </xs:appinfo>
+  </xs:annotation>
+</xs:schema>

@@ -1,0 +1,56 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Navbar.master.cs" Inherits="ProjectGroup1.Views.Navbar" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <style>
+        nav {
+            margin: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: lightgray;
+            /*padding: 20px;*/
+        }
+    </style>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+
+        <nav>
+            <h2>JAwels & Diamonds</h2>
+            <div>
+                <asp:LinkButton ID="HomePageLB" runat="server" OnClick="HomePageLB_Click">Home Page</asp:LinkButton>
+
+                <%--Guest--%>
+                <asp:LinkButton ID="LoginLB" runat="server" Visible="false" OnClick="LoginLB_Click">Login</asp:LinkButton>
+                <asp:LinkButton ID="RegisterLB" runat="server" Visible="false" OnClick="RegisterLB_Click">Register</asp:LinkButton>
+
+                <%--Customer--%>
+                <asp:LinkButton ID="CartLB" runat="server" Visible="false" OnClick="CartLB_Click">Cart</asp:LinkButton>
+                <asp:LinkButton ID="MyOrdersLB" runat="server" Visible="false" OnClick="MyOrdersLB_Click">My Orders</asp:LinkButton>
+
+                <%--Admin--%>
+                <asp:LinkButton ID="AddJewelLB" runat="server" Visible="false" OnClick="AddJewelLB_Click">Add Jewel</asp:LinkButton>
+                <asp:LinkButton ID="ReportsLB" runat="server" Visible="false" OnClick="ReportsLB_Click">Reports</asp:LinkButton>
+                <asp:LinkButton ID="HandleOrderLB" runat="server" Visible="false" OnClick="HandleOrderLB_Click">Handle Orders</asp:LinkButton>
+
+                <%--semua kecuali guest--%>
+                <asp:LinkButton ID="ProfileLB" runat="server" Visible="false" OnClick="ProfileLB_Click">Profile</asp:LinkButton>
+                <asp:LinkButton ID="LogOutLB" runat="server" Visible="false" OnClick="LogOutLB_Click">Logout</asp:LinkButton>
+
+            </div>
+        </nav>
+
+
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
